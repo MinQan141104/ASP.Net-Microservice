@@ -10,3 +10,4 @@ D:\github\.Net-Microservices Project\ASP.Net-Microservice\Ecommerce\Catalog.Core
 D:\github\.Net-Microservices Project\ASP.Net-Microservice\Ecommerce\Catalog.Core\obj\Debug\net8.0\refint\Catalog.Core.dll
 D:\github\.Net-Microservices Project\ASP.Net-Microservice\Ecommerce\Catalog.Core\obj\Debug\net8.0\Catalog.Core.pdb
 D:\github\.Net-Microservices Project\ASP.Net-Microservice\Ecommerce\Catalog.Core\obj\Debug\net8.0\ref\Catalog.Core.dll
+D:\github\.Net-Microservices Project\ASP.Net-Microservice\Ecommerce\Catalog.Core\obj\Debug\net8.0\Catalog.Core.csproj.AssemblyReference.cache
